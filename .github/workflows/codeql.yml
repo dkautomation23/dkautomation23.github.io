@@ -23,7 +23,7 @@ jobs:
         language: ['javascript-typescript']
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: github/codeql-action/init@d8073367669608af8fbcc5f63dd0a0d52bb90cff # v4
+      - uses: github/codeql-action/init@c9bdab0e041fcb3ea9bd2d7bfc4599df9271457a # v4
         with:
           languages: ${{ matrix.language }}
           queries: security-extended
